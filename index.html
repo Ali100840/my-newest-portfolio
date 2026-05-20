@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Ali</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+
+        /* الوضع الأساسي */
+        *{scroll-behavior: smooth;}
+        body{
+            padding-top: 140px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        
+        /* الخلفية */
+        body.dark-mode{
+            background-color: black;
+            color: white;
+        }
+        body.light-mode{
+            background-color: white;
+            color: black;
+        }
+        
+        /* النافبار */
+        body.dark-mode .top-fixed{
+            background: black;
+        }
+        body.light-mode .top-fixed{
+            background: white;
+        }
+        
+        /* الكروت */
+        body.dark-mode .box{
+            background-color: #31363F;
+            color: white;
+        }
+        body.light-mode .box{
+            background-color: #f3f4f6;
+            color: black;
+        }
+        
+        /* المشاريع */
+        body.dark-mode .project-box{
+            background-color: black;
+            box-shadow: 1px 1px 5px white;
+        }
+        body.dark-mode .lob{background-color: #31363F;}
+        body.dark-mode .loc{background-color:#31363F;}
+        body.light-mode .project-box{
+            background-color: #e5e7eb;
+            box-shadow: 1px 1px 5px gray;
+        }
+        body.light-mode .lob{background-color: #e5e7eb;}
+        body.light-mode .loc{background-color: #e5e7eb;}
+        
+        
+        /* الروابط */
+        body.dark-mode .jk{
+            color: white;
+        }
+        body.light-mode .jk{
+            color: black;
+        }
+        
+        /* النصوص */
+        body.dark-mode h1{
+            color: #316B83; 
+        }
+        body.light-mode h1{
+            color:#316B83; 
+           
+        }
+        
+        /* باقي الكود تبعك */
+        .top-fixed {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            padding-bottom: 30px;
+        }
+        
+        .bo{            
+            height: 50px;
+            border-radius: 40px;
+            box-shadow: 0 0 10px ;
+            margin: 20px auto;
+            padding: 10px;
+            width: 90%;
+            max-width: 1500px;
+            transition: all 0.3s ease;
+            margin-top: 200px;
+        }
+        
+        .bol{            
+            height: 50px;
+            border-radius: 40px;
+            box-shadow: 0 0 10px ;
+            margin: 20px auto;
+            padding: 10px;
+            width: 90%;
+            max-width: 1500px;
+            transition: all 0.3s ease;
+            margin-top: 300px;
+        }
+        
+        .box {
+            border-radius: 40px;
+            margin: 60px auto;
+            padding: 20px;
+            width: 90%;
+            max-width: 600px;
+            transition: all 0.3s ease;
+            margin-top: 60px;
+        }
+        
+        .bx {
+            padding: 10px;
+            width: 90%;
+            max-width: 1500px;
+            transition: all 0.3s ease;
+        }
+        
+        button {
+            width: 60px;
+            height: 40px;
+            border: none;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        
+        #n1 {
+            margin-left: 150px;
+            border-radius: 40px 0px 0px 40px;
+            margin-top: 40px;
+        }
+        
+        #n2 {
+            border-radius: 0px 40px 40px 0px;
+        }
+        
+        ul {
+            list-style-type: none;
+        }
+        
+        li {
+            display: inline-block;
+            margin-left: 30px;
+            font-size: large;
+        }
+        
+        .jk{
+            text-decoration: none;
+        }
+        
+        .jk:hover{
+            color: darkslategray;
+        }
+        
+        .box:hover{scale: 1.1;}
+        .bol:hover{width: 30%;}
+        .bo:hover{width: 500px;}
+        .kl:hover{height: 300px; width: 300px;}
+        .A:hover{font-size: small;}
+        
+        @media (hover: none) {
+            .bx:hover,
+            .box:hover,
+            .bo:hover,
+            .bol:hover,
+            .kl:hover {
+                width: auto !important;
+                height: auto !important;
+                padding: inherit !important;
+                font-size: inherit !important;
+            }
+        }
+        
+        </style>
+
+    
+<script>
+    $(document).ready(function(){
+        // وضع نهاري
+        $('#n1').click(function(){
+            $('body').removeClass('dark-mode').addClass('light-mode');
+        });
+
+        // وضع ليلي
+        $('#n2').click(function(){
+            $('body').removeClass('light-mode').addClass('dark-mode');
+        });
+    });
+</script>
+        
+        
+
+
+                
+            
+
+            
+            
+    </script>
+</head>
+<body class="dark-mode">
+
+       
+        
+
+
+   
+    
+
+
+
+<div class="top-fixed">
+
+   <center>
+
+
+    <ul class="bx" id="io" >
+        <h1 style="display: inline-block; color: aliceblue; margin-right: 210px; background-color: darkslategray; border-radius: 100px;width: 50px;">A</h1>
+        
+        
+        <li class="jk"><a href=""></a>Home</li>
+        <li><a href="#B" class="jk">About me</a></li>
+        <li><a href="#A" class="jk">Projects</a></li>
+        <li><a href="#C" class="jk">Contact</a></li>
+        
+        <button id="n1">☀️</button>
+        <button id="n2">🌙</button>
+       
+    </ul>
+
+    <hr>
+</center>
+</div>
+
+
+    <center>
+        
+ 
+        
+
+        <ul class="box" id="ioo">
+            <h1 style="color: #316B83;" id="B">Im Ali,Web developer</h1>
+            
+            <p>I build modern and responsive web</p>
+        </ul>
+
+        
+
+        
+
+        <ul class="box">
+            <h1>My Tools:</h1>
+            <img src="css-fcba6b473cb1125595dc28163be24eb673907258b5f6f6c82967a0587a9df20c.svg" width="100" height="50">
+            <img src="htmll.png" width="70" height="60">
+            <img src="jss.png" width="100" height="60">
+        </ul>
+        <ul class="bo"><h1 id="A"  style="color: darkslategray; margin-bottom: 600px;"    >My project</h1></ul>
+        <style>
+            .project-box {
+                margin-top: 40px;
+                background-color: black;
+                width: 430px;
+                height: 450px;
+                border-radius: 40px;
+                box-shadow: 0 0 10px white
+                ;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                transition: 0.3s;
+            }
+        
+            .project-box img {
+                border-radius: 30px;
+                width: 400px;
+                height: 400px;
+            }
+        </style>
+        
+        <div style="display:flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-top: 20px;">
+            
+            <div id="project1" class="project-box">
+                <a href="https://tools-markett.onrender.com/">
+                   <img src="Screenshot 2025-06-25 075935.png"> 
+                
+                    
+                    
+                </a>
+            </div>
+        
+            <div id="project2" class="project-box">
+                <a href="https://ycwknlmt33.preview.dora.run/?project=2424855&device=Desktop&high-performance=true">
+                    <img src="Screenshot 2025-06-25 082629.png">
+                </a>
+            </div>
+        
+            <div id="project5" class="project-box">
+                <a href="https://ali100840.github.io/kinza/">
+                    <img src="Screenshot 2026-05-20 043758.png">
+                </a>
+            </div>
+            
+        
+        </div>
+        <a href="https://ali100840.github.io/my-new-portfolio/"> <p style="color: white;box-shadow: 1px 1px 1px white; float: left; border: 4px 4px 4px; border-radius:40px ;">more...</p></a>
+       
+    
+            
+             
+            
+        
+        
+            
+        
+        
+        
+
+
+        
+        <section id="C"><ul class="bol"><h1 style=" color: darkslategray;">Contact me</h1>
+            <div class="lob" style="display: inline-block; border-radius: 40px; margin-top: 30px;" ><img src="gmail.webp" alt="" style=" padding: 40px;" width="100" height="100" >
+            <h4> E</h4></div>
+            <div class="loc" style="display: inline-block;display: inline-block; border-radius: 40px;margin-left: 120px; margin-top: 30px;" >
+                  <img src="phone.avif" alt="" style=" padding: 40px;  " width="100" height="100">
+            <h4>+962 799623085</h4>
+             
+            </div>
+            
+         
+            
+
+</body>
+</html>
